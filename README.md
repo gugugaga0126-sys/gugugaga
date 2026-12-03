@@ -105,31 +105,17 @@ haru-focus/
 
 ---
 
-## 6. GitHub 제출 방법 / GitHub 提交方法
+## 6. GitHub 저장소 / GitHub 仓库
 
-1. GitHub에서 새 저장소를 만듭니다.  
-   在 GitHub 创建新仓库。
-2. 이 폴더의 파일을 업로드하거나 아래 명령으로 push합니다.  
-   上传此文件夹中的文件，或使用以下命令推送：
-
-```bash
-git init
-git add .
-git commit -m "feat: add bilingual focus timer"
-git branch -M main
-git remote add origin https://github.com/YOUR-ID/haru-focus.git
-git push -u origin main
-```
-
-3. 저장소의 **Code** 탭 URL을 LMS에 제출합니다.  
-   将仓库 **Code** 标签页 URL 提交到 LMS。
+이 작품은 아래 저장소에 push되어 있습니다.  
+本项目已推送到以下仓库：
 
 ```text
-https://github.com/YOUR-ID/haru-focus
+https://github.com/gugugaga0126-sys/gugugaga
 ```
 
-> Git이 설치되어 있지 않다면 GitHub 웹에서 **Add file → Upload files**로 이 폴더의 파일을 업로드하고 Commit해도 됩니다.  
-> 如果没有安装 Git，也可以在 GitHub 网页使用 **Add file → Upload files** 上传本文件夹并提交。
+LMS에는 위 **Code** 탭 URL을 그대로 제출하면 됩니다.  
+在 LMS 中直接提交上面的 **Code** 页面 URL 即可。
 
 > 비밀번호, API 키, 토큰, 개인정보는 저장소에 올리지 않습니다.  
 > 请勿上传密码、API 密钥、令牌或个人信息。
