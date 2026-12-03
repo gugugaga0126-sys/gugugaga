@@ -1,0 +1,14 @@
+# local browser test profiles
+.chrome-test/
+.chrome-profile*/
+test_app.mjs
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python static server
+__pycache__/
+*.pyc
